@@ -1,3 +1,5 @@
+Status: eFuse settlement DISABLED / NOT PASSED. No live coin, wallet, or emission.
+
 ## Exactly what we are
 
 DualisCapax is building the perpetual world: computation measured to the Joule,
